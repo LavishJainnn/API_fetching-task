@@ -3,8 +3,8 @@ import useFetch from './useFetch'
 const App = () => {
   const { data, loading, error } = useFetch("https://api.escuelajs.co/api/v1/products")
   
-  if (loading) return <p>Loading...</p>
-  if (error) return <p style={{ color: "red" }}>Error: check your network connection</p>
+  if (loading) return <p className='align-middle justify-center flex text-center w-screen'>Loading...</p>
+  if (error) return <p className='align-middle justify-center flex text-center w-screen text-red-500'>Error: check your network connection</p>
 
   return (
     <div className="grid grid-cols-4 gap-4 p-4">
