@@ -30,7 +30,7 @@ Live demmo: https://apifetchingsite.netlify.app/
 
 1. Clone the repository:
 terminal:
-git clone https://github.com/your-username/product-listing-app.git
+git clone [https://github.com/your-username/product-listing-app.git](https://github.com/LavishJainnn/API_fetching-task.git)
 cd product-listing-app
 npm install
 npm run dev
