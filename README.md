@@ -21,6 +21,7 @@ Live demmo: https://apifetchingsite.netlify.app/
 
 ## 🧠 Project Structure
 
+<img width="503" height="212" alt="image" src="https://github.com/user-attachments/assets/79744138-e920-406b-88b9-8328632a4c95" />
 
 
 ---
