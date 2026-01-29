@@ -1,12 +1,95 @@
-# React + Vite
+# 🛍️ Product Listing App (React + Custom Hook)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A clean and beginner-friendly React project that demonstrates how to fetch and display data from an external API using a **custom React hook (`useFetch`)**.  
+This app retrieves products from the Fake Store API (EscuelaJS) and displays them in a responsive grid layout with loading and error handling.
+Live demmo: https://apifetchingsite.netlify.app/
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Features
 
-## Expanding the ESLint configuration
+- 📡 Fetches real-time product data from an external API  
+- 🔁 Reusable custom hook for data fetching (`useFetch`)  
+- ⏳ Loading state handling  
+- ❌ Error state handling  
+- 🖼️ Product image preview  
+- ✂️ Truncated description for better UI  
+- 📱 Responsive grid layout  
+- 🎨 Tailwind CSS for styling (optional but recommended)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 🧠 Project Structure
+
+
+
+---
+
+## 📦 Installation & Setup
+
+1. Clone the repository:
+terminal:
+git clone https://github.com/your-username/product-listing-app.git
+cd product-listing-app
+npm install
+npm run dev
+
+---
+
+🔗 API Used: https://api.escuelajs.co/api/v1/products
+
+---
+
+Custom Hook: useFetch
+The useFetch hook is responsible for:
+Making the API request,
+Managing loading, data, and error states,
+Returning structured response for easy usage
+  "const { data, loading, error } = useFetch(url);"
+This makes your component cleaner and more maintainable.
+
+---
+
+🖥️ UI Logic
+
+In App.jsx:
+Shows Loading... while fetching data
+Shows Error message if fetch fails
+Displays product cards when data is available
+
+Each card shows:
+Product image
+Title
+Short description
+Price
+
+🎨 Styling
+
+This project uses Tailwind CSS utility classes:
+Example:
+<div className="grid grid-cols-4 gap-4 p-4">
+
+If Tailwind is not installed, you can replace classes with your own CSS.
+
+🛠️ Tech Stack
+
+React
+JavaScript (ES6+)
+Fetch API
+Tailwind CSS (for styling)
+Vite (recommended)
+
+📌 Learning Outcome
+This project helps you understand:
+How to create and use custom hooks
+API integration in React
+State and side-effect management
+Professional project structuring
+Clean UI rendering logic
+
+Perfect for:
+Frontend beginners, React learners, and portfolio projects.
+
+📄 License: This project is open-source and free to use for learning and personal projects.
+
+✨ Author: Lavish Jain (Full Stack Developer)
